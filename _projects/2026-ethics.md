@@ -8,9 +8,11 @@ image: /assets/images/boeing737.png
 
 ### Background
 
-In 2011, Boeing began developing the 737 MAX in response to competition from Airbus's A320neo. Rather than design a new aircraft, Boeing modified its existing 737 platform to accommodate larger, more fuel-efficient engines. These changes altered the aircraft's aerodynamic characteristics, prompting Boeing to introduce the Maneuvering Characteristics Augmentation System (MCAS).
+Boeing faced a commercial problem: how to compete with Airbus's A320neo without developing an entirely new aircraft. Its solution was to modify the existing 737 platform while minimizing changes to pilot training. Boeing introduced the Maneuvering Characteristics Augmentation System (MCAS) to address changes in the aircraft's handling characteristics.
 
-Boeing increased the authority of MCAS without testing the effects of repeated activations during its certification safety assessment. Boeing also relied on assumptions about pilots' ability to respond to unintended system behavior [1, 2]. These decisions contributed to two fatal crashes.
+As development progressed, Boeing increased the authority of MCAS but did not test the effects of repeated activations during its certification safety assessment. Boeing also assumed that pilots could recognize and respond to unintended system behavior [1, 2]. These decisions contributed to two fatal crashes.
+
+The resulting technical failures raise questions about the professional judgment of those responsible for the aircraft. Although commercial pressures influenced the development of the 737 MAX, individuals ultimately made, approved, and implemented its design decisions. The distinction between institutional pressure and individual responsibility forms the basis of this ethical analysis.
 
 ### Scope of Ethical Analysis
 
