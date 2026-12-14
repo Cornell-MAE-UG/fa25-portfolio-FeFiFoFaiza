@@ -17,7 +17,7 @@ Our team developed an analytical model using airfoil theory to evaluate the span
 
 ![CAD Model]({{ '/assets/images/blade-cad.png' | relative_url }})
 
-*CAD model of the final blade geometry.*
+*Figure 1: CAD model of the final blade geometry.*
 
 ### Testing & Results
 
@@ -25,7 +25,7 @@ The fabricated blades were tested at three wind velocities under varying braking
 
 ![Power Curves]({{ '/assets/images/power-curves.png' | relative_url }})
 
-*Experimental power curves at varying wind velocities.*
+*Figure 2: Experimental power curves at varying wind velocities. *
 
 ### My Contribution
 
