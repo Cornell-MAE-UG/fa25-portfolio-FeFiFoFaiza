@@ -1,6 +1,6 @@
 ---
 layout: project
-title: The Ethics of Complicity
+title: Engineering Boeing Ethics
 description: Professional Responsibility in the Boeing 737 MAX Crisis
 technologies: [Engineering Ethics, ASME Code of Ethics, Luegenbiehl Framework]
 image: /assets/images/boeing737.png
