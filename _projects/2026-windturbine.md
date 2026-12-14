@@ -15,7 +15,7 @@ As part of MAE 4272, our team designed, fabricated, and tested a small-scale win
 
 Our team developed an analytical model using airfoil theory to evaluate the spanwise distribution of aerodynamic forces. Chord length, pitch, and twist distributions were determined with respect to local flow conditions and angle of attack. Structural analysis was performed to estimate bending stresses, while theoretical power and torque calculations informed the blade geometry within the limitations of the experimental apparatus.
 
-![CAD Model](/assets/images/blade-cad.png)
+![CAD Model]({{ '/assets/images/blade-cad.png' | relative_url }})
 
 *CAD model of the final blade geometry.*
 
@@ -23,7 +23,7 @@ Our team developed an analytical model using airfoil theory to evaluate the span
 
 The fabricated blades were tested at three wind velocities under varying braking loads. Measurements of rotational speed and torque were used to construct experimental and normalized power curves. The final design achieved a maximum mechanical power of 1.077 W at 1,792 RPM and produced approximately 4.2% more peak power than the previous optimized blade under comparable wind conditions. While the design satisfied the brake power and torque constraints during testing, excessive rotational speeds under lower braking loads identified opportunities for further optimization of chord and twist distributions.
 
-![Power Curves](/assets/images/power-curves.png)
+![Power Curves]({{ '/assets/images/blade-power-curves.png' | relative_url }})
 
 *Experimental power curves at varying wind velocities.*
 
