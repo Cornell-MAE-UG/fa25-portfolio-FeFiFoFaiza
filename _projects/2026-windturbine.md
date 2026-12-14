@@ -23,7 +23,7 @@ Our team developed an analytical model using airfoil theory to evaluate the span
 
 The fabricated blades were tested at three wind velocities under varying braking loads. Measurements of rotational speed and torque were used to construct experimental and normalized power curves. The final design achieved a maximum mechanical power of 1.077 W at 1,792 RPM and produced approximately 4.2% more peak power than the previous optimized blade under comparable wind conditions. While the design satisfied the brake power and torque constraints during testing, excessive rotational speeds under lower braking loads identified opportunities for further optimization of chord and twist distributions.
 
-![Power Curves]({{ '/assets/images/blade-power-curves.png' | relative_url }})
+![Power Curves]({{ '/assets/images/power-curves.png' | relative_url }})
 
 *Experimental power curves at varying wind velocities.*
 
